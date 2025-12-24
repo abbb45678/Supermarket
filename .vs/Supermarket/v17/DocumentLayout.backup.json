@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\project\\ccodes\\Supermarket\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB7E414-318D-4458-8964-64B692F12F9C}|Supermarket\\Supermarket.vcxproj|C:\\project\\ccodes\\Supermarket\\Supermarket\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FB7E414-318D-4458-8964-64B692F12F9C}|Supermarket\\Supermarket.vcxproj|solutionrelative:Supermarket\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB7E414-318D-4458-8964-64B692F12F9C}|Supermarket\\Supermarket.vcxproj|C:\\project\\ccodes\\Supermarket\\Supermarket\\functions.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FB7E414-318D-4458-8964-64B692F12F9C}|Supermarket\\Supermarket.vcxproj|solutionrelative:Supermarket\\functions.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB7E414-318D-4458-8964-64B692F12F9C}|Supermarket\\Supermarket.vcxproj|C:\\project\\ccodes\\Supermarket\\Supermarket\\Super.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FB7E414-318D-4458-8964-64B692F12F9C}|Supermarket\\Supermarket.vcxproj|solutionrelative:Supermarket\\Super.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 168,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "functions.c",
+              "DocumentMoniker": "C:\\project\\ccodes\\Supermarket\\Supermarket\\functions.c",
+              "RelativeDocumentMoniker": "Supermarket\\functions.c",
+              "ToolTip": "C:\\project\\ccodes\\Supermarket\\Supermarket\\functions.c",
+              "RelativeToolTip": "Supermarket\\functions.c",
+              "ViewState": "AgIAAHoBAAAAAAAAAAAAAIwBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-07-08T08:38:49.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.c",
+              "DocumentMoniker": "C:\\project\\ccodes\\Supermarket\\Supermarket\\main.c",
+              "RelativeDocumentMoniker": "Supermarket\\main.c",
+              "ToolTip": "C:\\project\\ccodes\\Supermarket\\Supermarket\\main.c",
+              "RelativeToolTip": "Supermarket\\main.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-07-08T07:08:27.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Super.h",
+              "DocumentMoniker": "C:\\project\\ccodes\\Supermarket\\Supermarket\\Super.h",
+              "RelativeDocumentMoniker": "Supermarket\\Super.h",
+              "ToolTip": "C:\\project\\ccodes\\Supermarket\\Supermarket\\Super.h",
+              "RelativeToolTip": "Supermarket\\Super.h",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-08T07:31:37.292Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 102,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

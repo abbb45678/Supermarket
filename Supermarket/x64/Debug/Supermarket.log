@@ -1,0 +1,6 @@
+﻿  functions.c
+C:\project\ccodes\Supermarket\Supermarket\functions.c(82,15): warning C4101: “G_id”: 未引用的局部变量
+C:\project\ccodes\Supermarket\Supermarket\functions.c(82,7): warning C4101: “G_name”: 未引用的局部变量
+C:\project\ccodes\Supermarket\Supermarket\functions.c(81,8): warning C4101: “quantity”: 未引用的局部变量
+C:\project\ccodes\Supermarket\Supermarket\functions.c(83,8): warning C4101: “out_price”: 未引用的局部变量
+  Supermarket.vcxproj -> C:\project\ccodes\Supermarket\x64\Debug\Supermarket.exe
